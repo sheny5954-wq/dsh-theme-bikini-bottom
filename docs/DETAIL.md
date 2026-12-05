@@ -1,0 +1,1 @@
+![The SpongeBob companion, little Bikini Bottom fish, and rising bubbles](preview.svg)

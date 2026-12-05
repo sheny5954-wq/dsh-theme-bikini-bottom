@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bikini Bottom Buddies",
+    "description": "Recolors the Web GUI with a Bikini Bottom palette in both light and dark schemes, raises translucent bubbles through the window, and sends a few little Bikini Bottom fish swimming along beside the pointer. In an open session a SpongeBob companion sits under the message composer: his pupils follow the mouse and he speaks a line when clicked. Clicking anywhere blooms a small ring of bubbles. The Bubbles pill beside him turns the moving artwork off, and on the blank home screen the same pill sits at the bottom centre of the window. The choice is remembered in this browser; a system reduced-motion setting disables the animation.",
+    "detail": "docs/DETAIL.md"
+  }
+}
