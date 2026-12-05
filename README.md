@@ -36,7 +36,7 @@ From a local checkout:
 2. **Add plugin** → choose this folder.
 3. Refresh the page.
 
-Or, once the repository is published:
+Or install the published repository:
 
 ```sh
 dsh plugin --profile <profile> add github:sheny5954-wq/dsh-theme-bikini-bottom
